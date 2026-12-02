@@ -4,8 +4,8 @@
   "name": "Arch Capital Group Ltd.",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": true,
-  "fetchedAt": "2026-12-02T17:09:48Z",
+  "patched": false,
+  "fetchedAt": "2026-12-02T17:19:26Z",
   "bars": [
     {
       "date": "2024-12-02",
@@ -4522,8 +4522,8 @@
       "open": 106.13999938964844,
       "high": 106.93000030517578,
       "low": 106.0,
-      "close": 106.35,
-      "volume": 286341.0
+      "close": 106.25,
+      "volume": 300926.0
     }
   ]
 }

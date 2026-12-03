@@ -4,8 +4,8 @@
   "name": "VERSAMET ROYALTIES CORPORATION",
   "tz": "America/Toronto",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-03T17:08:53Z",
+  "patched": true,
+  "fetchedAt": "2026-12-03T17:19:09Z",
   "bars": [
     {
       "date": "2025-12-10",
@@ -2227,8 +2227,8 @@
       "open": 11.1899995803833,
       "high": 11.260000228881836,
       "low": 11.0,
-      "close": 11.25,
-      "volume": 20152.0
+      "close": 11.23,
+      "volume": 21552.0
     }
   ]
 }

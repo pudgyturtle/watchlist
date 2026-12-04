@@ -4,8 +4,8 @@
   "name": "Texas Pacific Land Corporation",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-04T15:10:13Z",
+  "patched": true,
+  "fetchedAt": "2026-12-04T15:18:33Z",
   "bars": [
     {
       "date": "2024-12-04",
@@ -4522,8 +4522,8 @@
       "open": 273.3500061035156,
       "high": 283.760009765625,
       "low": 272.7749938964844,
-      "close": 278.75,
-      "volume": 67879.0
+      "close": 276.34,
+      "volume": 73396.0
     }
   ]
 }

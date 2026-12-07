@@ -3,9 +3,9 @@
   "symbol": "ACGL",
   "name": "Arch Capital Group Ltd.",
   "tz": "America/New_York",
-  "source": "yahoo-query1",
+  "source": "yahoo-query2",
   "patched": true,
-  "fetchedAt": "2026-12-07T19:41:19Z",
+  "fetchedAt": "2026-12-07T19:52:26Z",
   "bars": [
     {
       "date": "2024-12-09",
@@ -4504,8 +4504,8 @@
       "open": 107.69000244140625,
       "high": 107.69000244140625,
       "low": 105.22,
-      "close": 105.48,
-      "volume": 515195.0
+      "close": 105.515,
+      "volume": 538801.0
     }
   ]
 }

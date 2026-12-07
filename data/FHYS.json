@@ -5,7 +5,7 @@
   "tz": "America/New_York",
   "source": "yahoo-query1",
   "patched": true,
-  "fetchedAt": "2026-12-07T20:41:38Z",
+  "fetchedAt": "2026-12-07T20:48:22Z",
   "bars": [
     {
       "date": "2024-12-09",

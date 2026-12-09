@@ -4,8 +4,8 @@
   "name": "Markel Group Inc.",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": true,
-  "fetchedAt": "2026-12-09T20:03:58Z",
+  "patched": false,
+  "fetchedAt": "2026-12-09T20:20:22Z",
   "bars": [
     {
       "date": "2024-12-09",
@@ -4521,9 +4521,9 @@
       "ts": 1796826600,
       "open": 1916.760009765625,
       "high": 1919.77001953125,
-      "low": 1900.0,
-      "close": 1905.65,
-      "volume": 24462.0
+      "low": 1896.75,
+      "close": 1896.75,
+      "volume": 26469.0
     }
   ]
 }

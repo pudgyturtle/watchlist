@@ -4,8 +4,8 @@
   "name": "Caterpillar, Inc.",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": true,
-  "fetchedAt": "2026-12-09T16:41:11Z",
+  "patched": false,
+  "fetchedAt": "2026-12-09T16:48:58Z",
   "bars": [
     {
       "date": "2024-12-09",
@@ -4522,8 +4522,8 @@
       "open": 561.4099731445312,
       "high": 571.0900268554688,
       "low": 561.4099731445312,
-      "close": 568.03,
-      "volume": 474190.0
+      "close": 567.75,
+      "volume": 492691.0
     }
   ]
 }

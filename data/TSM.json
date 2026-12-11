@@ -4,8 +4,8 @@
   "name": "Taiwan Semiconductor Manufactur",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-11T16:50:34Z",
+  "patched": true,
+  "fetchedAt": "2026-12-11T17:11:20Z",
   "bars": [
     {
       "date": "2024-12-11",
@@ -4522,8 +4522,8 @@
       "open": 323.2099914550781,
       "high": 331.5,
       "low": 321.80999755859375,
-      "close": 329.25,
-      "volume": 6015525.0
+      "close": 330.79,
+      "volume": 6609648.0
     }
   ]
 }

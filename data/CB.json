@@ -4,8 +4,8 @@
   "name": "Chubb Limited",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-15T19:03:57Z",
+  "patched": true,
+  "fetchedAt": "2026-12-15T19:17:24Z",
   "bars": [
     {
       "date": "2024-12-16",
@@ -4513,8 +4513,8 @@
       "open": 353.3699951171875,
       "high": 353.94500732421875,
       "low": 349.0,
-      "close": 351.125,
-      "volume": 1137322.0
+      "close": 351.23,
+      "volume": 1214854.0
     }
   ]
 }

@@ -4,8 +4,8 @@
   "name": "Kinsale Capital Group, Inc.",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": true,
-  "fetchedAt": "2026-12-16T14:20:52Z",
+  "patched": false,
+  "fetchedAt": "2026-12-16T14:36:51Z",
   "bars": [
     {
       "date": "2024-12-16",
@@ -4511,10 +4511,19 @@
       "date": "2026-12-15",
       "ts": 1797345000,
       "open": 396.239990234375,
-      "high": 398.865,
+      "high": 398.864990234375,
       "low": 393.1199951171875,
-      "close": 393.14,
-      "volume": 233826.0
+      "close": 393.1400146484375,
+      "volume": 233800.0
+    },
+    {
+      "date": "2026-12-16",
+      "ts": 1797431400,
+      "open": 396.239990234375,
+      "high": 390.5,
+      "low": 382.79998779296875,
+      "close": 389.0,
+      "volume": 4286.0
     }
   ]
 }

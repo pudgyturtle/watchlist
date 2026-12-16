@@ -4,8 +4,8 @@
   "name": "iShares 1-5 Year Investment Gra",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-16T09:55:52Z",
+  "patched": true,
+  "fetchedAt": "2026-12-16T14:04:22Z",
   "bars": [
     {
       "date": "2024-12-16",
@@ -4506,6 +4506,15 @@
       "low": 51.33000183105469,
       "close": 51.36000061035156,
       "volume": 4302600.0
+    },
+    {
+      "date": "2026-12-15",
+      "ts": 1797345000,
+      "open": 51.369998931884766,
+      "high": 51.41,
+      "low": 51.345,
+      "close": 51.41,
+      "volume": 4883628.0
     }
   ]
 }

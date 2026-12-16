@@ -4,8 +4,8 @@
   "name": "Franco-Nevada Corporation",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-16T09:55:48Z",
+  "patched": true,
+  "fetchedAt": "2026-12-16T14:04:17Z",
   "bars": [
     {
       "date": "2024-12-16",
@@ -4506,6 +4506,15 @@
       "low": 242.02999877929688,
       "close": 246.6300048828125,
       "volume": 897000.0
+    },
+    {
+      "date": "2026-12-15",
+      "ts": 1797345000,
+      "open": 246.7100067138672,
+      "high": 252.78,
+      "low": 245.935,
+      "close": 251.18,
+      "volume": 721864.0
     }
   ]
 }

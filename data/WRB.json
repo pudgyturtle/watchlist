@@ -4,8 +4,8 @@
   "name": "W.R. Berkley Corporation",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-16T09:55:47Z",
+  "patched": true,
+  "fetchedAt": "2026-12-16T14:04:16Z",
   "bars": [
     {
       "date": "2024-12-16",
@@ -4506,6 +4506,15 @@
       "low": 71.70999908447266,
       "close": 72.77999877929688,
       "volume": 2209000.0
+    },
+    {
+      "date": "2026-12-15",
+      "ts": 1797345000,
+      "open": 72.55000305175781,
+      "high": 73.33000183105469,
+      "low": 72.38999938964844,
+      "close": 72.77,
+      "volume": 2093980.0
     }
   ]
 }

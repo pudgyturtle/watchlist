@@ -4,8 +4,8 @@
   "name": "Federated Hermes Short Duration",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-16T09:55:52Z",
+  "patched": true,
+  "fetchedAt": "2026-12-16T14:04:22Z",
   "bars": [
     {
       "date": "2024-12-16",
@@ -4506,6 +4506,15 @@
       "low": 22.3700008392334,
       "close": 22.39900016784668,
       "volume": 26600.0
+    },
+    {
+      "date": "2026-12-15",
+      "ts": 1797345000,
+      "open": 22.389999389648438,
+      "high": 22.415000915527344,
+      "low": 22.389999389648438,
+      "close": 22.405,
+      "volume": 26074.0
     }
   ]
 }

@@ -4,8 +4,8 @@
   "name": "Johnson & Johnson",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-16T23:35:05Z",
+  "patched": true,
+  "fetchedAt": "2026-12-17T01:20:47Z",
   "bars": [
     {
       "date": "2024-12-17",
@@ -4509,10 +4509,10 @@
     },
     {
       "date": "2026-12-16",
-      "ts": 1797431400,
-      "open": 253.02999877929688,
-      "high": 256.4800109863281,
-      "low": 251.33999633789062,
+      "ts": 1797454802,
+      "open": 255.6699981689453,
+      "high": 256.48,
+      "low": 251.34,
       "close": 253.5,
       "volume": 10666903.0
     }

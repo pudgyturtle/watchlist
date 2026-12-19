@@ -4,8 +4,8 @@
   "name": "iShares Gold Trust Shares",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-19T00:40:15Z",
+  "patched": true,
+  "fetchedAt": "2026-12-19T01:30:11Z",
   "bars": [
     {
       "date": "2024-12-19",
@@ -4509,10 +4509,10 @@
     },
     {
       "date": "2026-12-18",
-      "ts": 1797604200,
-      "open": 68.37000274658203,
-      "high": 68.81529998779297,
-      "low": 68.13999938964844,
+      "ts": 1797627600,
+      "open": 69.56999969482422,
+      "high": 69.56999969482422,
+      "low": 68.14,
       "close": 68.5,
       "volume": 5021808.0
     }

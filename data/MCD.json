@@ -4,8 +4,8 @@
   "name": "McDonald's Corporation",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": true,
-  "fetchedAt": "2026-12-21T18:35:29Z",
+  "patched": false,
+  "fetchedAt": "2026-12-21T18:49:49Z",
   "bars": [
     {
       "date": "2024-12-23",
@@ -4504,8 +4504,8 @@
       "open": 280.6000061035156,
       "high": 283.125,
       "low": 280.25,
-      "close": 280.88,
-      "volume": 1571680.0
+      "close": 281.125,
+      "volume": 1647035.0
     }
   ]
 }

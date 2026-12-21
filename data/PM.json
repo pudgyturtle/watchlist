@@ -4,8 +4,8 @@
   "name": "Philip Morris International Inc",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-21T20:05:16Z",
+  "patched": true,
+  "fetchedAt": "2026-12-21T20:18:23Z",
   "bars": [
     {
       "date": "2024-12-23",
@@ -4504,8 +4504,8 @@
       "open": 180.22000122070312,
       "high": 180.8800048828125,
       "low": 178.33999633789062,
-      "close": 180.5,
-      "volume": 1696740.0
+      "close": 180.595,
+      "volume": 1776382.0
     }
   ]
 }

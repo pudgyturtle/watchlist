@@ -4,8 +4,8 @@
   "name": "Coca-Cola Company (The)",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-23T14:17:59Z",
+  "patched": true,
+  "fetchedAt": "2026-12-23T14:39:03Z",
   "bars": [
     {
       "date": "2024-12-23",
@@ -4506,6 +4506,15 @@
       "low": 92.13999938964844,
       "close": 92.77999877929688,
       "volume": 16611100.0
+    },
+    {
+      "date": "2026-12-23",
+      "ts": 1798036200,
+      "open": 94.08999633789062,
+      "high": 93.9000015258789,
+      "low": 93.44999694824219,
+      "close": 93.84,
+      "volume": 620636.0
     }
   ]
 }

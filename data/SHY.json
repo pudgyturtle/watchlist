@@ -4,8 +4,8 @@
   "name": "iShares 1-3 Year Treasury Bond ",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-23T14:18:02Z",
+  "patched": true,
+  "fetchedAt": "2026-12-23T14:39:05Z",
   "bars": [
     {
       "date": "2024-12-23",
@@ -4506,6 +4506,15 @@
       "low": 81.04000091552734,
       "close": 81.05000305175781,
       "volume": 3533900.0
+    },
+    {
+      "date": "2026-12-23",
+      "ts": 1798036200,
+      "open": 81.06999969482422,
+      "high": 81.08,
+      "low": 81.0625,
+      "close": 81.07,
+      "volume": 121324.0
     }
   ]
 }

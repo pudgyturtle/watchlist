@@ -4,8 +4,8 @@
   "name": "Bitcoin USD",
   "tz": "UTC",
   "source": "yahoo-query1",
-  "patched": true,
-  "fetchedAt": "2026-12-23T17:02:52Z",
+  "patched": false,
+  "fetchedAt": "2026-12-23T17:25:00Z",
   "bars": [
     {
       "date": "2024-12-23",
@@ -6583,8 +6583,8 @@
       "open": 47973.51171875,
       "high": 47973.51171875,
       "low": 46163.80859375,
-      "close": 46719.89,
-      "volume": 32124854272.0
+      "close": 46966.25,
+      "volume": 32188778496.0
     }
   ]
 }

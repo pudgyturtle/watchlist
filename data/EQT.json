@@ -4,8 +4,8 @@
   "name": "EQT Corporation",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": true,
-  "fetchedAt": "2026-12-23T02:44:38Z",
+  "patched": false,
+  "fetchedAt": "2026-12-23T14:09:11Z",
   "bars": [
     {
       "date": "2024-12-23",
@@ -4506,15 +4506,6 @@
       "low": 46.290000915527344,
       "close": 46.349998474121094,
       "volume": 8435600.0
-    },
-    {
-      "date": "2026-12-22",
-      "ts": 1797973346,
-      "open": 46.349998474121094,
-      "high": 48.71,
-      "low": 46.349998474121094,
-      "close": 48.4,
-      "volume": 10239322.0
     }
   ]
 }

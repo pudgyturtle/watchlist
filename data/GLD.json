@@ -4,8 +4,8 @@
   "name": "SPDR Gold Shares",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": true,
-  "fetchedAt": "2026-12-23T02:44:35Z",
+  "patched": false,
+  "fetchedAt": "2026-12-23T14:09:08Z",
   "bars": [
     {
       "date": "2024-12-23",
@@ -4506,15 +4506,6 @@
       "low": 330.79998779296875,
       "close": 331.2900085449219,
       "volume": 7302200.0
-    },
-    {
-      "date": "2026-12-22",
-      "ts": 1797973200,
-      "open": 331.2900085449219,
-      "high": 331.67,
-      "low": 328.35,
-      "close": 329.68,
-      "volume": 6348310.0
     }
   ]
 }

@@ -4,8 +4,8 @@
   "name": "Deere & Company",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-23T20:32:27Z",
+  "patched": true,
+  "fetchedAt": "2026-12-23T20:51:35Z",
   "bars": [
     {
       "date": "2024-12-23",
@@ -4513,8 +4513,8 @@
       "open": 631.5,
       "high": 639.5,
       "low": 626.7999877929688,
-      "close": 638.0,
-      "volume": 359910.0
+      "close": 638.17,
+      "volume": 395459.0
     }
   ]
 }

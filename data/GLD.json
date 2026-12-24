@@ -5,7 +5,7 @@
   "tz": "America/New_York",
   "source": "yahoo-query1",
   "patched": true,
-  "fetchedAt": "2026-12-24T15:03:17Z",
+  "fetchedAt": "2026-12-24T15:17:37Z",
   "bars": [
     {
       "date": "2024-12-24",
@@ -4520,10 +4520,10 @@
       "date": "2026-12-24",
       "ts": 1798122600,
       "open": 333.0,
-      "high": 333.62,
+      "high": 334.1050109863281,
       "low": 332.475,
-      "close": 333.51,
-      "volume": 882831.0
+      "close": 333.96,
+      "volume": 1073112.0
     }
   ]
 }

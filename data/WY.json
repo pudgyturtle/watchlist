@@ -4,8 +4,8 @@
   "name": "Weyerhaeuser Company",
   "tz": "America/New_York",
   "source": "yahoo-query1",
-  "patched": false,
-  "fetchedAt": "2026-12-30T18:52:32Z",
+  "patched": true,
+  "fetchedAt": "2026-12-30T19:04:07Z",
   "bars": [
     {
       "date": "2024-12-30",
@@ -4522,8 +4522,8 @@
       "open": 19.200000762939453,
       "high": 19.25,
       "low": 18.809999465942383,
-      "close": 18.875,
-      "volume": 2682335.0
+      "close": 18.86,
+      "volume": 2827979.0
     }
   ]
 }
